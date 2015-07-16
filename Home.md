@@ -20,8 +20,8 @@ How to update your Airboxlab unit to the latest firmware
 ## For Windows users
 
 * Connect the airboxlab to your computer via USB and make sure it is on.
-* Download and unzip the following [application](http://foobot.io/2keep/Flash_Tool_Windows.zip) to update your airboxlab.
-* Run Airboxlab flashing tool.exe. If no airboxlab device is detected, it may means that windows driver are not installed. You can fin them [here](http://foobot.io/2keep/Airboxlab_Driver_Install.zip).
+* Download and unzip the following [application](http://foobot.io/2keep/airboxlab/Flash_Tool_Windows.zip) to update your airboxlab.
+* Run Airboxlab flashing tool.exe. If no airboxlab device is detected, it may means that windows driver are not installed. You can fin them [here](http://foobot.io/2keep/airboxlab/Airboxlab_Driver_Install.zip).
 * Click the “Flash the airboxlab” button
 
 ![abl_flash_tool.jpg](http://foobot.io/2keep/airboxlab/abl_flash_tool.jpg)
